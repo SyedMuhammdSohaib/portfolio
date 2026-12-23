@@ -218,22 +218,39 @@ footer { padding-top: 32px; font: 13px var(--mono); color: var(--muted); display
         <a class="shot" href="images/resume-1.png" target="_blank" rel="noopener" title="Open full screenshot"><img src="images/resume-1.png" style="object-position: center 11%" alt="AI Resume Analyzer screenshot" onerror="this.parentNode.remove()"><span>View full screenshot ↗</span></a>
         <div class="body">
           <div class="head"><h3>AI Resume Analyzer</h3><span class="tag-state live">Live</span></div>
-          <p>Upload a PDF resume and get an ATS score with strengths, weaknesses and suggestions, in English, Roman Urdu, Urdu or Hindi.</p>
+          <p>Upload a PDF or Word resume and get an ATS score with strengths, weaknesses and suggestions, in English, Roman Urdu, Urdu or Hindi.</p>
           <ul class="feat">
-            <li>Finds weak lines and rewrites them, then exports the improved CV as a Word file</li>
+            <li>Finds weak lines and rewrites them, then exports the improved CV as Word or PDF</li>
             <li>Bullet rewriter turns one weak resume line into 3 stronger, results-focused versions</li>
             <li>Matches the resume against a job description and writes a cover letter</li>
+            <li>Android app with the same tools, optional accounts and synced history</li>
           </ul>
-          <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>FastAPI</li><li>LangChain</li><li>Groq</li><li>Vercel</li></ul>
+          <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>FastAPI</li><li>LangChain</li><li>Groq</li><li>Expo</li><li>Supabase</li><li>Vercel</li></ul>
           <div class="links">
             <a class="btn primary" href="https://ai-resume-analyzer-huf5.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+            <a class="btn" href="https://ai-resume-analyzer-huf5.vercel.app/download" target="_blank" rel="noopener">Android app ↗</a>
             <a class="btn" href="https://github.com/SyedMuhammdSohaib/AI-ResumeAnalyzer" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </div>
       </article>
 
       <article class="proj">
-        <a class="shot" href="images/clinic-1.png" target="_blank" rel="noopener" title="Open full screenshot"><img src="images/clinic-1.png" alt="Pediatric Epilepsy Clinic Assistant screenshot" onerror="this.parentNode.remove()"><span>View full screenshot ↗</span></a>
+        <a class="shot" href="images/whatsapp-1.jpg" target="_blank" rel="noopener" title="Open full screenshot"><img src="images/whatsapp-1.jpg" alt="WhatsApp AI Agent screenshot" onerror="this.parentNode.remove()"><span>View full screenshot ↗</span></a>
+        <div class="body">
+          <div class="head"><h3>WhatsApp AI Agent</h3><span class="tag-state local">Runs locally</span></div>
+          <p>A personal assistant that reads and sends WhatsApp messages, by text or voice, in English and Urdu.</p>
+          <ul class="feat">
+            <li>Never sends a message until you say yes, which is enforced in code and not left to the model</li>
+            <li>Summarizes a chat, a group or the whole day, and schedules messages for later</li>
+            <li>Reminders, a daily briefing, web search and YouTube playback in the same chat</li>
+          </ul>
+          <ul class="stack"><li>LangGraph</li><li>MCP</li><li>Groq / Gemini</li><li>FastAPI</li><li>Next.js</li><li>Tavily</li></ul>
+          <div class="links"><a class="btn" href="https://github.com/SyedMuhammdSohaib/whatsapp-ai-agent" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="shot" href="images/clinic-1.png" target="_blank" rel="noopener" title="Open full screenshot"><img src="images/clinic-1.png" style="aspect-ratio: 1343/545" alt="Pediatric Epilepsy Clinic Assistant screenshot" onerror="this.parentNode.remove()"><span>View full screenshot ↗</span></a>
         <div class="body">
           <div class="head"><h3>Pediatric Epilepsy Clinic Assistant</h3><span class="tag-state progress">In progress</span></div>
           <p>A parent app (Urdu/English) and a doctor dashboard for epilepsy care. The AI only shows doctor-approved answers and never gives medical advice on its own.</p>
@@ -243,22 +260,22 @@ footer { padding-top: 32px; font: 13px var(--mono); color: var(--muted); display
             <li>Doctor dashboard with patient timelines, red-flag alerts and 30-day adherence</li>
           </ul>
           <ul class="stack"><li>FastAPI</li><li>PostgreSQL</li><li>Next.js</li><li>Gemini</li><li>RAG</li><li>pytest · 65 tests</li></ul>
-          <div class="links"><span class="soon">GitHub link coming soon</span></div>
+          <div class="links"><a class="btn" href="https://github.com/SyedMuhammdSohaib/clinic-assistant" target="_blank" rel="noopener">GitHub ↗</a></div>
         </div>
       </article>
 
       <article class="proj">
         <a class="shot" href="images/jarvis-1.png" target="_blank" rel="noopener" title="Open full screenshot"><img src="images/jarvis-1.png" alt="Jarvis Voice Assistant screenshot" onerror="this.parentNode.remove()"><span>View full screenshot ↗</span></a>
         <div class="body">
-          <div class="head"><h3>Jarvis Voice Assistant</h3><span class="tag-state progress">In progress</span></div>
+          <div class="head"><h3>Jarvis Voice Assistant</h3><span class="tag-state local">Runs locally</span></div>
           <p>A desktop assistant you can talk or type to in 6 languages. It answers by voice in the same language.</p>
           <ul class="feat">
             <li>Searches the web and reports weather, time and system stats</li>
             <li>Opens apps and sites, plays music, and controls volume, lock and shutdown</li>
-            <li>Reads your screen and documents, drafts WhatsApp messages and emails, and types by dictation</li>
+            <li>Sends WhatsApp messages, works with files and runs Python code, asking you first</li>
           </ul>
-          <ul class="stack"><li>Python</li><li>Groq</li><li>Gemini Vision</li><li>SpeechRecognition</li><li>edge-tts</li><li>CustomTkinter</li></ul>
-          <div class="links"><span class="soon">GitHub link coming soon</span></div>
+          <ul class="stack"><li>Python</li><li>Groq</li><li>SpeechRecognition</li><li>edge-tts</li><li>CustomTkinter</li></ul>
+          <div class="links"><a class="btn" href="https://github.com/SyedMuhammdSohaib/Jarvis-" target="_blank" rel="noopener">GitHub ↗</a></div>
         </div>
       </article>
 
